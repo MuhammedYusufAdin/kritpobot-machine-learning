@@ -1,0 +1,2 @@
+Bu Kripto Botu Geçmiş Verilerden Yararlanılarak Bir Sonuç Çıkartıyor Sadece Geçmiş Fiyatlar Ama Bildiğimiz Gibi Kripto Sadece Geçmiş
+Veriler Değil Aynı Zamanda Haberler Yani Manipülasyonda Yapılıyor Onlarıda Eklemek Lazım Yanş Bu Bot Sadece -Geçmiş Veriler İle İşlem Yapar-
